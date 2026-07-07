@@ -1,0 +1,18 @@
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = pertes_pct ~ variete, data = cacao_data)
+
+$variete
+                                              diff       lwr      upr     p adj
+Forastero haut rendement-Amelonado      0.41831830 -1.581197 2.417833 0.9792895
+Hybride CNRA-Amelonado                 -0.65759023 -2.606410 1.291229 0.8890010
+Hybride PA150-Amelonado                -0.01455205 -2.151886 2.122781 1.0000000
+Trinitario-Amelonado                    0.04776970 -2.087863 2.183402 0.9999969
+Hybride CNRA-Forastero haut rendement  -1.07590853 -3.241956 1.090139 0.6563470
+Hybride PA150-Forastero haut rendement -0.43287035 -2.769975 1.904234 0.9868609
+Trinitario-Forastero haut rendement    -0.37054860 -2.706098 1.965001 0.9927014
+Hybride PA150-Hybride CNRA              0.64303818 -1.650844 2.936920 0.9406102
+Trinitario-Hybride CNRA                 0.70535993 -1.586937 2.997657 0.9182577
+Trinitario-Hybride PA150                0.06232175 -2.392250 2.516894 0.9999948
+
